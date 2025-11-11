@@ -1,0 +1,460 @@
+@media screen and (max-width: 1440px) {
+  
+  .nome-do-hotel{ 
+    width: 258px;
+  }
+
+  .quantidade-de-avaliaçoes2 {
+    /* border: 1px solid saddlebrown; */
+    padding-left: 40px;
+    padding-top: 16px;
+  }
+  
+
+  .nome-do-hotel p {
+    font-size: 1.2rem;
+  }
+
+  .avaliaçao-da-localizaçao {
+padding-left: 32px;
+
+}
+
+.hotel-card-filho3 p{
+  width: 150px;
+}
+
+
+.comprar {
+  margin-left: 128px;
+}
+
+.hotel-card-filho5{
+  font-size: 0.7rem;
+  width: 400px;
+}
+}
+
+
+
+  @media screen and (max-width: 1024px) {
+   
+   .preferencias{
+    font-size: 0.9rem;
+   }
+   
+   
+   
+    header {
+      width: 100%;
+    }
+    .topo {
+      justify-content: center;
+    }
+  
+    .logo {
+      justify-content: center;
+      align-items: center;
+      /* border: 1px solid blue; */
+      margin: 0;
+      width: 40%;
+      margin-left: 5%;
+    }
+  
+    .barra-de-pesquisa {
+      width: 170px;
+    }
+  
+    .barra-de-pesquisa::placeholder {
+      font-size: 8px;
+      padding-left: 16px;
+    }
+  
+    .para-onde-voce-vai {
+      background-image: url("/img/icone-cama.webp");
+      background-repeat: no-repeat;
+      background-position: 10px center;
+      background-size: 20px;
+    }
+  
+    #barra-meio {
+      flex-basis: 200px;
+      background-image: url("/img/icone-calendário.webp");
+      background-repeat: no-repeat;
+      background-position: 10px center;
+      background-size: 20px;
+      text-align: center;
+    }
+  
+    #barra-meio::placeholder {
+      font-size: 10px;
+      padding-left: 8px;
+    }
+  
+    .pessoas {
+      background-image: url("/img/icone-usuário.webp");
+      background-repeat: no-repeat;
+      background-position: 10px center;
+      background-size: 20px;
+    }
+    
+    /*  AQUI MAIN */
+
+    .imagem-hotel img{
+      width: 200px;
+
+    height: 200px;
+    }
+
+    .nome-do-hotel{ 
+      width: 160px;
+    }
+
+    .nome-do-hotel img{
+      height: 20px;
+    }
+    
+    .nome-do-hotel p {
+      font-size: 1.0rem;
+    }
+  
+
+    .quantidade-de-avaliaçoes2 {
+      /* border: 1px solid saddlebrown; */
+      padding-left: 24px;
+      padding-top: 16px;
+    }
+
+    .quantidade-de-avaliaçoes2 p{
+      font-size: 0.9rem;
+    }
+    
+  .hotel-card-filho2{
+    font-size: 0.7rem;
+  }
+  .hotel-card-filho2 a {
+    padding-left: 8px;
+  }
+  
+    .avaliaçao-da-localizaçao {
+  padding-left: 8px;
+  
+  }
+
+  
+  .hotel-card-filho3 p{
+    width: 150px;
+    font-size: 0.9rem;
+  }
+  
+  
+  .comprar {
+    margin-left: 32px;
+    width: 120px;
+    height: 30px;
+  }
+  .comprar a{
+    font-size: 0.6rem;
+  }
+  
+  .hotel-card-filho4 p{
+    width: 150px;
+    font-size: 0.9rem;
+  }
+
+  .hotel-card-filho5{
+    font-size: 0.63rem;
+    width: 320px;
+  }
+
+
+  }
+
+  @media  screen and (max-width:768px){
+    header {
+      width: 101vw;
+    }
+    body {
+      font-size: 0.9rem;
+    }
+  
+    nav {
+      display: none;
+    }
+    .topo {
+      height: 100px;
+    }
+  
+    .menu-mobile {
+      display: flex;
+    }
+    .menu-mobile img{
+      height: 25px;
+    }
+  
+    .formulario {
+      display: flex;
+      flex-direction: column;
+      height: 200px;
+      width: 95%;
+    }
+  
+    .barra-de-pesquisa {
+      height: 50px;
+      width: 700px;
+    }
+  
+    #barra-meio {
+      flex-basis: 50px;
+      width: 700px;
+      margin-top: 4px;
+      margin-bottom: 4px;
+    }
+    #pesquisar {
+      width: 700px;
+      margin-top: 8px;
+    }
+  
+/*  AQUI MAIN */
+
+.cima-main{
+margin-top: 128px;
+  }
+
+  .preferencias{
+    width: 20%;
+    margin-left: 8px;
+    font-size: 0.7rem;
+  }
+
+  .preferencias div{
+    width: 130px;
+  }
+
+  .hotel-card{
+    width: 75%;
+    margin-right: 8px;
+  }
+
+  .imagem-hotel img{
+    width: 230px;
+  }
+
+  /* Footer */
+
+  .consideraçoes-finais{
+    font-size: 0.8rem
+  }
+
+  .consideraçoes-finais-2 a{
+    font-size: 0.9rem;
+  }
+
+  .plataformas-filho{
+    height: 30px;
+  }
+}
+
+@media screen and (max-width:425px){
+  header {
+    width: 101vw;
+  }
+  body {
+    font-size: 0.7rem;
+  }
+
+  .barra-de-pesquisa {
+    height: 50px;
+    width: 400px;
+  }
+
+  #barra-meio {
+    flex-basis: 50px;
+    width: 400px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  #pesquisar {
+    width: 400px;
+    margin-top: 8px;
+  }
+
+  /* AQUI MAIN */
+
+.preferencias{
+  display: none;
+}
+
+
+
+.hotel-card{
+  display: flex;
+  flex-direction: column;
+  height: 470px;
+}
+
+.imagem-hotel img {
+  height: 200px;
+  width:300px;
+}
+
+/* Footer */
+
+  .logo-final img {
+    height: 100px;
+    width: 50px;
+  }
+
+  .footer-final-pai {
+    margin-top: 104px;
+  }
+
+  .consideraçoes-finais a {
+    font-size: 0.5rem;
+  }
+
+  .consideraçoes-finais h3 {
+    font-size: 0.5rem;
+  }
+
+  .consideraçoes-finais-2 a {
+    font-size: 0.5rem;
+  }
+
+  .plataformas-filho {
+    width: 20px;
+    height: 20px;
+  }
+}
+@media screen  and (max-width:320px){
+  header {
+    width: 101vw;
+  }
+  body {
+    font-size: 0.5rem;
+  }
+
+  .barra-de-pesquisa {
+    height: 50px;
+    width: 300px;
+  }
+
+  #barra-meio {
+    flex-basis: 50px;
+    width: 300px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  #pesquisar {
+    width: 300px;
+    margin-top: 8px;
+  }
+
+  /* MAIN */
+
+  .hotel-card{
+    height: 500px;
+  }
+
+  .cima-main a{
+    font-size: 0.7rem;
+    width: 70px;
+  }
+ .pesquisar-resultados{
+  font-size: 0.7rem
+ }
+.hotel p{
+  width: 200px;
+}
+
+.imagem-hotel img{
+  width: 220px;
+}
+
+.nome-do-hotel p{
+  font-size: 0.8rem;
+}
+
+.nome-do-hotel img{
+  height: 15px;
+}
+
+.quantidade-de-avaliaçoes2 {
+  /* border: 1px solid saddlebrown; */
+  padding-left: 0px;
+  padding-top: 16px;
+}
+
+.quantidade-de-avaliaçoes2 p{
+  font-size: 0.6rem;
+  padding-left: 8px;
+}
+
+.hotel-card-filho2{
+font-size: 0.55rem;
+}
+.hotel-card-filho2 a {
+padding-left: 8px;
+}
+
+.avaliaçao-da-localizaçao {
+padding-left: 8px;
+
+}
+
+
+.hotel-card-filho3 p{
+width: 100px;
+font-size: 0.8rem;
+}
+
+
+.comprar {
+margin-left: 16px;
+width: 120px;
+height: 30px;
+}
+.comprar a{
+font-size: 0.6rem;
+}
+
+.hotel-card-filho4 p{
+width: 150px;
+font-size: 0.8rem;
+}
+
+.hotel-card-filho5{
+font-size: 0.63rem;
+width: 235px;
+}
+
+ /* Footer */
+ .logo-final img {
+  height: 100px;
+  width: 50px;
+}
+
+.footer-final-pai {
+  margin-top: 104px;
+}
+
+.consideraçoes-finais a {
+  font-size: 0.4rem;
+}
+
+.consideraçoes-finais h3 {
+  font-size: 0.4rem;
+}
+.consideraçoes-finais-2 a {
+  font-size: 0.4rem;
+}
+
+.plataformas-filho {
+  width: 15px;
+  height: 15px;
+}
+.plataformas {
+  margin-left: 8px;
+}
+
+}

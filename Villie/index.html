@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villie</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/index-responsivo.css">
+  <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <!-- Área de topo: logo + navegação -->
+    <div class="topo">
+      <div class="logo">
+        <a href="index.html"><img src="img/logo.png" alt="Logo Alienigena"></a>
+        <h1>Villie</h1>
+
+      </div>
+
+      <nav>
+        <div class="moeda link-branco">
+          <a href="#">BRL</a>
+        </div>
+
+        <div class="linguagem link-branco">
+          <a href="#">
+            <img src="img/bandeira-brasil.png" alt="Bandeira do Brasil para mudar linguagem">
+          </a>
+        </div>
+
+        <a href="ajuda.html">
+          <div class="ajuda link-branco">
+            <img src="img/ajuda.png" alt="Símbolo de Ajuda">
+          </div>
+        </a>
+
+        <div class="anuncie link-branco ">
+          <a href="">Anuncie sua propriedade</a>
+        </div>
+
+        <div class="login">
+          <a href="#" id="login1">Cadastre-se</a>
+          <a href="#" id="login2">Login</a>
+        </div>
+      </nav>
+
+      <nav class="menu-mobile">
+        <div class="link-branco">
+          <a href="#">
+            <img src="img/menu.webp" alt="Imagem que encaminha para o menu">
+          </a>
+        </div>
+        <div class="link-branco">
+          <a href="#">
+            <img src="img/usuário redondo.webp" alt="Imagem que encaminha para a central de cadastro">
+          </a>
+        </div>
+      </nav>
+
+    </div>
+
+
+    <!-- AQUI TEXTO DO HEADER -->
+    <div class="texto-header">
+      <h1>Aonde vamos dormir hoje?</h1>
+      <p>Encontre os melhores hotéis e pousadas com os melhores preços...</p>
+    </div>
+
+
+    <!-- Formularios header -->
+    <form class="formulario">
+      <input type="text" placeholder="Para onde você vai?" class="barra-de-pesquisa para-onde-voce-vai">
+      <input type=" text" placeholder="Data de check-in   --   check- " class="barra-de-pesquisa" id="barra-meio">
+      <input type=" text" placeholder="2 adultos · 0 criança · 1 cômodo" class="barra-de-pesquisa pessoas">
+      <input type="submit" value="Pesquisar" id="pesquisar">
+    </form>
+  </header>
+
+
+  <!-- meio do site -->
+  <main>
+    <section class="inicio-main">
+      <form class="buscando-voos">
+        <input type="checkbox" id="checkbox-voos">
+        <label for="checkbox-voos">Estou procurando voos</label>
+      </form>
+    </section>
+
+    <article class="primeira-parte">
+
+      <div class="texto-inicial-main">
+        <h2>Pesquise por tipo de acomodação</h2>
+      </div>
+      <div class="cards-pai">
+        <a href="direcionamento.html">
+          <div class="cards">
+            <img src="img/img-1.jpg" alt="Imagem hotel" class="cards-filho">
+            <h3>Hotéis</h3>
+          </div>
+        </a>
+        <a href="direcionamento-2.html">
+          <div class="cards">
+            <img src="img/img-2.jpg" alt="Imagem de interior de um apartamento de luxo" class="cards-filho">
+            <h3>Apartamentos</h3>
+          </div>
+        </a>
+        <a href="direcionamento-3.html">
+          <div class="cards">
+            <img src="img/img-3.jpg" alt="Imagem de resort" class="cards-filho">
+            <h3>Resorts</h3>
+          </div>
+        </a>
+        <a href="direcionamento-4.html">
+          <div class="cards">
+            <img src="img/img-4.jpg" alt="Imagem de Hotel estilo Villas" class="cards-filho">
+            <h3>Villas</h3>
+          </div>
+        </a>
+      </div>
+    </article>
+
+    <!-- SEGUNDA PARTE DE HOTÉIS -->
+
+    <article class="segunda-parte">
+      <div class="texto-segunda-parte">
+        <h2>Destinos mais procurados</h2>
+        <p>Opções mais procuradas por viajantes do Brasil</p>
+      </div>
+      <div class="cards1-pai">
+        <a href="#">
+          <div class="cards1-filho  hover-cards" id="cards1-imagem1">
+            <h3>São Paulo</h3>
+            <img src="img/bandeira-Brasil-quadrada.jpg" alt="Imagem da bandeira do Brasil">
+          </div>
+        </a>
+        <a href="#">
+          <div class="cards1-filho  hover-cards" id="cards1-imagem2">
+            <h3>Rio de Janeiro</h3>
+            <img src="img/bandeira-Brasil-quadrada.jpg" alt="Imagem da bandeira do Brasil">
+          </div>
+        </a>
+      </div>
+      <div class="cards2-pai">
+        <a href="#">
+          <div class="cards2-filho  hover-cards" id="cards2-imagem1">
+            <h3>Curitiba</h3>
+            <img src="img/bandeira-Brasil-quadrada.jpg" alt="Imagem da bandeira do Brasil">
+          </div>
+        </a>
+        <a href="#">
+          <div class="cards2-filho  hover-cards" id="cards2-imagem2">
+            <h3>Belo Horizonte </h3>
+            <img src="img/bandeira-Brasil-quadrada.jpg" alt="Imagem da bandeira do Brasil">
+          </div>
+        </a>
+        <a href="#">
+          <div class="cards2-filho  hover-cards" id="cards2-imagem3">
+            <h3>Brasília</h3>
+            <img src="img/bandeira-Brasil-quadrada.jpg" alt="Imagem da bandeira do Brasil">
+          </div>
+        </a>
+      </div>
+
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-inicial-pai">
+      <div class="footer-inicial-filho">
+        <h3>Sobre o Villie</h3><br>
+        <a href="#" class="link-final">Recursos e políticas</a><br>
+        <a href="#" class="link-final">Segurança</a><br>
+        <a href="#" class="link-final">Fale conosco</a><br>
+        <a href="#" class="link-final">políticas de acessibilidade</a><br>
+      </div>
+      <div class="footer-inicial-filho">
+
+        <h3>Explore</h3> <br>
+        <a href="#" class="link-final">Faça uma avaliação</a><br>
+        <a href="#" class="link-final">Adicione o local</a><br>
+        <a href="#" class="link-final">Inscreva-se</a><br>
+        <a href="ajuda.html" class="link-final">central de Ajuda</a><br>
+        <a href="#" class="link-final">Histórico de Viagem</a><br>
+
+      </div>
+      <div class="footer-inicial-filho">
+
+        <h3>Faça negócios conosco</h3><br>
+        <a href="#" class="link-final">Proprietarios</a><br>
+        <a href="#" class="link-final">Pacote premium</a><br>
+        <a href="#" class="link-final">Anuncie conosco</a><br>
+      </div>
+      <div class="footer-inicial-filho">
+        <h3>Fale conosco</h3><br>
+        <a href="#" class="link-final">Contate-nos</a><br>
+        <a href="Funcionamento.html" class="link-final">Como o site funciona</a><br>
+      </div>
+    </div>
+    <div class="footer-final-pai">
+      <div class="logo-final">
+        <img src="img/logo.png" alt="Imagem da logo de Alienigena">
+      </div>
+
+      <div class="consideraçoes-finais">
+        <a href="#" class="consideraçoes-finais-link-final">Termos de uso</a>
+        <h3>©Grupovillie.ltda</h3>
+      </div>
+      <div class="consideraçoes-finais-2">
+        <a href="#" class="consideraçoes-finais-link-final" id="consideraçoes-finais-2-link1">Politícas de
+          privacidade</a>
+        <a href="#" class="consideraçoes-finais-link-final">Cookies</a>
+      </div>
+      <div class="plataformas">
+
+        <a href="https://tiktok.com" target="_blank"> <img src="img/tiktok.webp"
+            alt="imagem direcionando para o Tik tok" class="plataformas-filho">
+        </a>
+        <a href="https://facebook.com" target="_blank"><img src="img/facebook.webp"
+            alt="imagem direcionando para o Facebook" class="plataformas-filho">
+        </a>
+        <a href="https://x.com" target="_blank"><img src="img/twitter.webp" alt="imagem direcionando para o Twitter"
+            class="plataformas-filho">
+        </a>
+        <a href="https://www.instagram.com" target="_blank"><img src="img/instragram.webp"
+            alt="imagem direcionando para o Instagram" class="plataformas-filho">
+        </a>
+        <a href="https://www.youtube.com" target="_blank"><img src="img/youtube.webp"
+            alt="imagem direcionando para o Youtube" class="plataformas-filho">
+        </a>
+      </div>
+    </div>
+
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,356 @@
+@media screen and (max-width: 768px) {
+  nav {
+    display: none;
+  }
+
+  .menu-mobile {
+    display: flex;
+  }
+  .menu-mobile img {
+    height: 25px;
+  }
+
+  /* Main */
+
+  .hotel {
+    height: 316px;
+  }
+
+  .hotel-pai {
+    height: 316px;
+  }
+
+  .foto-principal img {
+    height: 300px;
+  }
+
+  .imagens img {
+    height: 148px;
+  }
+
+  .imagem-hotel2 {
+    height: 120px;
+  }
+  .avaliaçoes {
+    font-size: 0.8rem;
+    width: 200px;
+    height: 300px;
+  }
+  .avaliaçoes-filho {
+    width: 198px;
+    height: 50px;
+  }
+  .avaliaçoes-meio {
+    width: 198px;
+    height: 50px;
+  }
+
+  .qualidade-hotel {
+    font-size: 0.6rem;
+    margin-top: 16px;
+  }
+
+  .avaliaçao-hospedes {
+    font-size: 0.6rem;
+  }
+
+  .frente-tras {
+    width: 195px;
+  }
+  .avaliador {
+    width: 198px;
+  }
+
+  .maps iframe {
+    width: 192px;
+    height: 120px;
+  }
+  /* Footer */
+  .consideraçoes-finais {
+    font-size: 0.8rem;
+  }
+
+  .consideraçoes-finais-2 a {
+    font-size: 0.9rem;
+  }
+
+  .plataformas-filho {
+    height: 30px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .menu-mobile img {
+    height: 20px;
+  }
+
+  .cima-main3 {
+    font-size: 0.7rem;
+    margin-bottom: 16px;
+  }
+
+  /* Main */
+
+  .hotel {
+    height: 216px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 16px;
+  }
+
+  .hotel-pai {
+    height: 216px;
+  }
+
+  .foto-principal img {
+    height: 200px;
+  }
+
+  .hotel2 {
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 16px;
+  }
+
+  .imagens img {
+    height: 98px;
+  }
+
+  .imagem-hotel2 {
+    height: 80px;
+  }
+  .avaliaçoes {
+    font-size: 0.8rem;
+    width: 120px;
+    height: 200px;
+  }
+  .avaliaçoes-filho {
+    width: 120px;
+    height: 50px;
+    font-size: 0.4rem;
+  }
+
+  .classificaçao {
+    width: 15px;
+    height: 15px;
+  }
+  .avaliaçoes-meio {
+    width: 120px;
+    height: 50px;
+  }
+
+  .qualidade-hotel {
+    font-size: 0.35rem;
+    margin-top: 16px;
+  }
+
+  .avaliaçao-hospedes {
+    font-size: 0.35rem;
+  }
+
+  .frente-tras {
+    width: 115px;
+  }
+  .frente-tras img {
+    height: 8px;
+  }
+  .avaliador {
+    width: 120px;
+  }
+
+  .avaliador p {
+    font-size: 0.4rem;
+  }
+
+  .bandeira-do-brasil-avaliador {
+    height: 15px;
+  }
+
+  .imagem-usuario {
+    height: 15px;
+  }
+
+  .avaliaçoes-final {
+    font-size: 0.5rem;
+    height: 40px;
+  }
+  .classificaçao-localizaçao {
+    width: 20px;
+    height: 20px;
+  }
+
+  .maps {
+    width: 120px;
+  }
+
+  .maps iframe {
+    width: 110px;
+    height: 80px;
+  }
+
+  /* Footer */
+
+  .logo-final img {
+    height: 100px;
+    width: 50px;
+  }
+
+  .footer-final-pai {
+    margin-top: 104px;
+  }
+
+  .consideraçoes-finais a {
+    font-size: 0.5rem;
+  }
+
+  .consideraçoes-finais h3 {
+    font-size: 0.5rem;
+  }
+
+  .consideraçoes-finais-2 a {
+    font-size: 0.5rem;
+  }
+
+  .plataformas-filho {
+    width: 20px;
+    height: 20px;
+  }
+  .link-final {
+    font-size: 0.6rem;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .logo img {
+    width: 50px;
+    height: 150px;
+  }
+  /* Main */
+
+  .hotel {
+    height: 166px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 16px;
+  }
+
+  .hotel-pai {
+    height: 166px;
+  }
+
+  .foto-principal img {
+    height: 150px;
+  }
+
+  .hotel2 {
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-left: 16px;
+  }
+
+  .imagens img {
+    height: 73px;
+  }
+
+  .imagem-hotel2 {
+    height: 60px;
+  }
+  .avaliaçoes {
+    font-size: 0.8rem;
+    width: 120px;
+    height: 150px;
+  }
+  .avaliaçoes-filho {
+    width: 120px;
+    height: 50px;
+    font-size: 0.4rem;
+  }
+
+  .classificaçao {
+    width: 15px;
+    height: 15px;
+  }
+  .avaliaçoes-meio {
+    width: 120px;
+    height: 50px;
+  }
+
+  .qualidade-hotel {
+    font-size: 0.35rem;
+    margin-top: 16px;
+  }
+
+  .avaliaçao-hospedes {
+    font-size: 0.35rem;
+  }
+
+  .frente-tras {
+    width: 115px;
+  }
+  .frente-tras img {
+    height: 8px;
+  }
+  .avaliador {
+    width: 120px;
+    margin-top: 8px;
+  }
+
+  .avaliador p {
+    font-size: 0.4rem;
+  }
+
+  .bandeira-do-brasil-avaliador {
+    height: 15px;
+  }
+
+  .imagem-usuario {
+    height: 15px;
+  }
+
+  .avaliaçoes-final {
+    font-size: 0.5rem;
+    height: 40px;
+  }
+  .classificaçao-localizaçao {
+    width: 20px;
+    height: 20px;
+  }
+
+  .maps {
+    width: 120px;
+  }
+
+  .maps iframe {
+    width: 110px;
+    height: 60px;
+  }
+
+  /* Footer */
+  .logo-final img {
+    height: 100px;
+    width: 50px;
+  }
+
+  .footer-final-pai {
+    margin-top: 104px;
+  }
+
+  .consideraçoes-finais a {
+    font-size: 0.4rem;
+  }
+
+  .consideraçoes-finais h3 {
+    font-size: 0.4rem;
+  }
+  .consideraçoes-finais-2 a {
+    font-size: 0.4rem;
+  }
+
+  .plataformas-filho {
+    width: 15px;
+    height: 15px;
+  }
+  .plataformas {
+    margin-left: 8px;
+  }
+}

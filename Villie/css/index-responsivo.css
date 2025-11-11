@@ -1,0 +1,375 @@
+@media screen and (max-width: 1440px) {
+  header {
+    width: 100%;
+  }
+  /* Parte 1 */
+  .cards {
+    width: 17.5%;
+  }
+
+  .cards-filho {
+    width: 230px;
+  }
+
+  /* Parte 2 */
+  .cards1-filho {
+    width: 490px;
+    height: 300px;
+  }
+  .cards2-filho {
+    width: 300px;
+    height: 200px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  header {
+    width: 100%;
+  }
+  .topo {
+    justify-content: center;
+  }
+
+  .logo {
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid blue; */
+    margin: 0;
+    width: 40%;
+    margin-left: 5%;
+  }
+
+  .barra-de-pesquisa {
+    width: 170px;
+  }
+
+  .barra-de-pesquisa::placeholder {
+    font-size: 8px;
+    padding-left: 16px;
+  }
+
+  .para-onde-voce-vai {
+    background-image: url("/img/icone-cama.webp");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    background-size: 20px;
+  }
+
+  #barra-meio {
+    flex-basis: 200px;
+    background-image: url("/img/icone-calendário.webp");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    background-size: 20px;
+    text-align: center;
+  }
+
+  #barra-meio::placeholder {
+    font-size: 10px;
+    padding-left: 8px;
+  }
+
+  .pessoas {
+    background-image: url("/img/icone-usuário.webp");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    background-size: 20px;
+  }
+
+  /* Responsivo main aqui */
+  /* Primeira parte */
+  .cards {
+    width: 17.5%;
+  }
+
+  .cards-filho {
+    width: 165px;
+  }
+
+  /* Segunda parte */
+
+  .segunda-parte {
+    margin-top: 8px;
+  }
+
+  .cards1-filho {
+    width: 330px;
+    height: 200px;
+  }
+
+  .cards2-filho {
+    height: 180px;
+    width: 220px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    width: 101vw;
+  }
+  body {
+    font-size: 0.9rem;
+  }
+
+  nav {
+    display: none;
+  }
+  .topo {
+    height: 100px;
+  }
+
+  .menu-mobile {
+    display: flex;
+  }
+
+  .formulario {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    width: 95%;
+  }
+
+  .barra-de-pesquisa {
+    height: 50px;
+    width: 700px;
+  }
+
+  #barra-meio {
+    flex-basis: 50px;
+    width: 700px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  #pesquisar {
+    width: 700px;
+    margin-top: 8px;
+  }
+
+  /* Responsivo main aqui */
+
+  .inicio-main {
+    width: 100%;
+    margin-left: 8px;
+  }
+  /* Primeira parte */
+
+  .primeira-parte {
+    width: 100%;
+    margin-left: 8px;
+  }
+
+  .cards {
+    width: 17.5%;
+  }
+
+  .cards-filho {
+    width: 165px;
+  }
+
+  /* Segunda parte */
+
+  .segunda-parte {
+    margin-top: 8px;
+    width: 100%;
+    margin-left: 8px;
+  }
+
+  .cards1-filho {
+    width: 375px;
+    height: 200px;
+  }
+
+  .cards2-filho {
+    height: 180px;
+    width: 240px;
+  }
+}
+@media screen and (max-width: 425px) {
+  header {
+    width: 101vw;
+  }
+  body {
+    font-size: 0.7rem;
+  }
+
+  .barra-de-pesquisa {
+    height: 50px;
+    width: 400px;
+  }
+
+  #barra-meio {
+    flex-basis: 50px;
+    width: 400px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  #pesquisar {
+    width: 400px;
+    margin-top: 8px;
+  }
+
+  /* Responsivo main aqui */
+
+  .inicio-main {
+    width: 100%;
+    margin-left: 8px;
+  }
+
+  /* Primeira parte */
+
+  .primeira-parte {
+    width: 100%;
+    margin-left: 8px;
+    /* border: 1px solid red; */
+  }
+
+  .cards-pai {
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid blue; */
+    align-items: center;
+    justify-content: center;
+  }
+
+  .cards {
+    width: 300px;
+    height: 150px;
+    /* border: 1px solid red; */
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .cards img {
+    height: 120px;
+    width: 200px;
+  }
+
+  .cards-filho {
+    width: 165px;
+  }
+
+  /* Segunda parte */
+
+  .segunda-parte {
+    margin-top: 8px;
+    width: 100%;
+    margin-left: 8px;
+  }
+
+  .cards1-pai {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cards1-filho {
+    width: 300px;
+    height: 200px;
+    margin-top: 24px;
+  }
+
+  .cards2-pai {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cards2-filho {
+    height: 200px;
+    width: 300px;
+    margin-top: 24px;
+  }
+
+  /* Footer */
+
+  .logo-final img {
+    height: 100px;
+    width: 50px;
+  }
+
+  .footer-final-pai {
+    margin-top: 104px;
+  }
+
+  .consideraçoes-finais a {
+    font-size: 0.5rem;
+  }
+
+  .consideraçoes-finais h3 {
+    font-size: 0.5rem;
+  }
+
+  .consideraçoes-finais-2 a {
+    font-size: 0.5rem;
+  }
+
+  .plataformas-filho {
+    width: 20px;
+    height: 20px;
+  }
+}
+@media screen and (max-width: 320px) {
+  header {
+    width: 101vw;
+  }
+  body {
+    font-size: 0.5rem;
+  }
+
+  .barra-de-pesquisa {
+    height: 50px;
+    width: 300px;
+  }
+
+  #barra-meio {
+    flex-basis: 50px;
+    width: 300px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  #pesquisar {
+    width: 300px;
+    margin-top: 8px;
+  }
+  /* AQUI MAIN */
+  .inicio-main label {
+    font-size: 0.8rem;
+    margin-left: 8px;
+  }
+
+  .primeira-parte h3 {
+    font-size: 1rem;
+  }
+
+  /* Footer */
+  .logo-final img {
+    height: 100px;
+    width: 50px;
+  }
+
+  .footer-final-pai {
+    margin-top: 104px;
+  }
+
+  .consideraçoes-finais a {
+    font-size: 0.4rem;
+  }
+
+  .consideraçoes-finais h3 {
+    font-size: 0.4rem;
+  }
+  .consideraçoes-finais-2 a {
+    font-size: 0.4rem;
+  }
+
+  .plataformas-filho {
+    width: 15px;
+    height: 15px;
+  }
+  .plataformas {
+    margin-left: 8px;
+  }
+}

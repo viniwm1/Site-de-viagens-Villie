@@ -1,0 +1,491 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cor1: #127369;
+  --cor2: #10403b;
+  --cor3: #8aa6a3;
+  --cor4: #4c5958;
+  --cor5: #bfbfbf;
+
+  --letra-principal: "Roboto", sans-serif;
+  --letra-secundária: "Pacifico", cursie;
+}
+
+body {
+  color: black;
+  font-family: var(--letra-principal);
+}
+
+/* HEADER ORGANIZADO EM COLUNAS */
+header {
+  background-color: var(--cor1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 150px;
+  color: white;
+}
+
+/* LINHA SUPERIOR (LOGO + NAV) */
+.topo {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* border: 1px solid blue; */
+}
+
+.logo {
+  display: flex;
+  /* border: 1px solid red; */
+  width: 25%;
+  margin-left: 15%;
+  align-items: center;
+  font-family: var(--letra-secundária);
+}
+
+.logo img {
+  width: 100px;
+  height: 150px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  /* border: 1px solid white; */
+  margin-right: 15%;
+  width: 45%;
+  justify-content: flex-end;
+}
+
+/* Itens do nav */
+.moeda {
+  font-weight: 1000;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.moeda a {
+  color: white;
+  padding: 16px;
+}
+
+.linguagem {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+}
+
+.linguagem img {
+  height: 50px;
+  width: 34px;
+}
+
+.ajuda {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+}
+
+.ajuda img {
+  height: 31px;
+}
+
+.anuncie {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  font-weight: 1000;
+  /* border: 1px solid blueviolet; */
+}
+
+.anuncie a {
+  padding: 16px;
+  color: white;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+}
+
+.login a {
+  padding: 5px 12px;
+  /* background-color: white; */
+  border: 1px solid var(--cor2);
+  color: var(--cor2);
+  border-radius: 5px;
+  font-weight: 500;
+  background-color: white;
+}
+
+/* Links de login 1 e 2 */
+#login1:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+#login2:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Aqui main */
+main {
+  display: flex;
+  flex-direction: column;
+  /* border: 1px solid blue; */
+  /* height: 700px; */
+}
+
+.cima-main {
+  display: flex;
+  justify-content: center;
+}
+
+.paginas {
+  display: flex;
+  width: 70%;
+  font-size: 15px;
+  margin-top: 16px;
+  /* border: 1px solid wheat; */
+}
+
+.cima-main2 {
+  /* border: 1px solid blue; */
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.hotel-texto-inicial {
+  width: 70%;
+  /* border: 1px solid brown; */
+}
+
+.cima-main3 {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.localizaçao {
+  width: 70%;
+}
+
+.localizaçao img {
+  height: 13px;
+}
+
+.localizaçao a {
+  text-decoration: underline;
+  color: black;
+}
+
+.menu-mobile {
+  display: none;
+}
+
+.hotel {
+  display: flex;
+  /* border: 1px solid green; */
+  align-items: center;
+  justify-content: center;
+}
+
+.hotel-pai {
+  /* border: 1px solid black; */
+  width: 70%;
+  height: 370px;
+  justify-content: flex-start;
+}
+
+.hotel-filho {
+  /* border: 1px solid black; */
+  display: flex;
+  width: 200px;
+  height: 200px;
+}
+
+.imagens img {
+  height: 180px;
+  border-radius: 5px;
+  width: 17vw;
+  margin-left: 8px;
+}
+
+.foto-principal img {
+  height: 363.5px;
+  width: 36.308vw;
+  border-radius: 5px;
+}
+.hotel-filho2 {
+  /* border: 1px solid blue; */
+  width: 400px;
+}
+
+.hotel2 {
+  display: flex;
+  justify-content: center;
+}
+
+.hotel2-pai {
+  display: flex;
+  /* border: 1px solid green; */
+  width: 70%;
+}
+
+.imagem-hotel2 {
+  height: 150px;
+  width: 13.1vw;
+  margin-right: 8px;
+  border-radius: 5px;
+}
+
+.avaliaçoes {
+  border: 2px solid var(--cor5);
+  background-color: white;
+  width: 260px;
+  height: 350px;
+  margin-left: 16px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+}
+
+.avaliaçoes-filho {
+  border-bottom: 2px solid var(--cor5);
+  width: 256px;
+  height: 220px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.quantidade-de-avaliaçoes {
+  margin-right: 8px;
+}
+
+.numero-de-avaliaçoes {
+  color: var(--cor5);
+}
+
+.classificaçao {
+  background-color: var(--cor1);
+  margin-right: 8px;
+  height: 30px;
+  width: 30px;
+  border-radius: 5px 5px 5px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avaliaçoes-filho2 {
+  width: 260px;
+}
+
+.avaliaçoes-meio {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.qualidade-hotel {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.avaliaçao-hospedes {
+  margin-top: 16px;
+  font-size: 12px;
+}
+
+.classificaçao-dos-hospedes {
+  height: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.frente-tras {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+}
+
+.frente-tras img {
+  height: 11px;
+  cursor: pointer;
+}
+
+.avaliador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+  border-bottom: 2px solid var(--cor5);
+  gap: 5px;
+  width: 256px;
+}
+
+.avaliador p {
+  font-size: 14px;
+}
+
+.imagem-usuario {
+  height: 35px;
+}
+
+.bandeira-do-brasil-avaliador {
+  height: 20px;
+  width: 25px;
+  object-fit: contain;
+}
+
+.avaliaçoes-final {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  gap: 8px;
+}
+.avaliaçoes-final p {
+  font-weight: bold;
+}
+.classificaçao-localizaçao {
+  background-color: var(--cor5);
+  border-radius: 5px 5px 5px 0px;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.maps iframe {
+  height: 150px;
+  width: 260px;
+  margin-left: 8px;
+  border-radius: 5px;
+}
+
+/* FOOTER AQUI */
+
+footer {
+  background-color: var(--cor3);
+  height: 450px;
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-inicial-pai {
+  /* border: 1px solid red; */
+  height: 150px;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+  width: 70%;
+}
+
+.footer-inicial-filho {
+  /* border: 1px solid black; */
+  height: 150px;
+  width: 200px;
+  line-height: 25px;
+}
+
+.link-final {
+  color: #323232;
+}
+
+.link-final:hover {
+  color: black;
+  text-decoration: underline;
+}
+
+.footer-final-pai {
+  /* border: 1px solid blue; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-top: 40px;
+  width: 70%;
+}
+
+.logo-final img {
+  width: 150px;
+  height: 210px;
+}
+
+.consideraçoes-finais {
+  /* border: 1px solid white; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.consideraçoes-finais a {
+  color: black;
+  font-weight: bold;
+  margin-bottom: 16px;
+  font-size: 18.72px;
+}
+
+.consideraçoes-finais-2 {
+  /* border: 1px solid white; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.consideraçoes-finais-2 a {
+  color: black;
+  font-size: 18.72px;
+  font-weight: bold;
+}
+
+#consideraçoes-finais-2-link1 {
+  margin-bottom: 16px;
+}
+
+.plataformas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* border: 1px solid blue; */
+}
+
+.plataformas-filho {
+  height: 40px;
+}
+
+.consideraçoes-finais-link-final:hover {
+  color: white;
+}
+
+.link-branco:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+}
+
+a {
+  text-decoration: none;
+}
